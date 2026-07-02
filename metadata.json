@@ -1,0 +1,6 @@
+{
+  "name": "Medication Dashboard",
+  "description": "A beautiful, interactive Today's Schedule medication dashboard with custom time-blocks, dosage visual indicators, progress tracking, and easy mark-as-taken logs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
